@@ -9,7 +9,8 @@ export function HeroReferenceVisual() {
         title="WE ARE LEBA — Digital Systems Studio"
         fill
         priority
-        sizes="100vw"
+        quality={90}
+        sizes="(max-width: 900px) 250vw, 100vw"
         className="hero-reference-image"
         style={{ filter: "none" }}
       />
