@@ -243,7 +243,7 @@ export function SeaducedExperienceCase() {
             <div>
               <h1>{t.title}</h1>
               <p className={styles.lead}>{t.lead}</p>
-              <a className={styles.visit} href="https://www.seaducedexperience.com" target="_blank" rel="noreferrer"><span>{t.visit}</span><b>www.seaducedexperience.com <ArrowUpRight /></b></a>
+              <a className={styles.visit} href="https://www.seaduced-experience.com" target="_blank" rel="noreferrer"><span>{t.visit}</span><b>www.seaduced-experience.com <ArrowUpRight /></b></a>
             </div>
             <dl className={styles.meta}>
               {t.meta.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
@@ -314,7 +314,7 @@ export function SeaducedExperienceCase() {
               ))}
             </ul>
           </div>
-          <a className={styles.visit} href="https://www.seaducedexperience.com" target="_blank" rel="noreferrer"><span>{t.visit}</span><b>www.seaducedexperience.com <ArrowUpRight /></b></a>
+          <a className={styles.visit} href="https://www.seaduced-experience.com" target="_blank" rel="noreferrer"><span>{t.visit}</span><b>www.seaduced-experience.com <ArrowUpRight /></b></a>
           <a className={styles.back} href="/work">← {t.closing.back}</a>
         </div>
       </section>
