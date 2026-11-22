@@ -8,6 +8,7 @@ import "../styles/hero-reference-tuning.css";
 import "../styles/hero-redesign.css";
 import "../styles/hero-final-overrides.css";
 import "../styles/language-layout.css";
+import LogoLoader from "@/components/loader/LogoLoader";
 import { InitialLanguage } from "@/components/i18n/LanguageProvider";
 import { LANGUAGE_COOKIE, type Language } from "@/components/i18n/language";
 
@@ -133,6 +134,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   return (
     <html lang={language}>
       <body className={geist.variable}>
+        <LogoLoader />
         <InitialLanguage language={language}>{children}</InitialLanguage>
         <script
           type="application/ld+json"
