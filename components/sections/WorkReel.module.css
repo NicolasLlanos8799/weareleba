@@ -267,6 +267,11 @@
   object-position: top center;
 }
 
+/* The Vokea panel has its logo against the left edge: crop from the right instead. */
+.shot[src^="/assets/vokea/"] {
+  object-position: top left;
+}
+
 .triptych {
   height: 100%;
   display: grid;

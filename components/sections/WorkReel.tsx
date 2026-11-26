@@ -6,8 +6,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useLanguage } from "@/components/i18n/LanguageProvider";
 import styles from "./WorkReel.module.css";
 
-type Kind = "shot" | "triptych" | "poster";
-
 type Theme = {
   bg: string;
   fg: string;
@@ -23,24 +21,17 @@ type Project = {
   description: string;
   tags: string[];
   href: string;
-  kind: Kind;
-  image?: string;
-  alt?: string;
+  image: string;
+  alt: string;
 };
 
 // Same palette the /work page already uses, one world per project.
 const themes: Theme[] = [
   { bg: "#0b0908", fg: "#f7f5f0", glow: "rgba(214,160,96,.20)", line: "rgba(246,216,173,.22)", shadow: ".6" },
-  { bg: "#f3f1ec", fg: "#202628", glow: "rgba(200,183,157,.38)", line: "rgba(32,38,40,.12)", shadow: ".22" },
   { bg: "#15191b", fg: "#f3f1ec", glow: "rgba(232,160,110,.16)", line: "rgba(241,238,232,.16)", shadow: ".6" },
   { bg: "#e8e6df", fg: "#202628", glow: "rgba(200,183,157,.38)", line: "rgba(32,38,40,.12)", shadow: ".22" },
   { bg: "#080b0d", fg: "#f3f1ec", glow: "rgba(120,90,220,.16)", line: "rgba(255,255,255,.12)", shadow: ".6" },
-];
-
-const covers = [
-  ["/assets/bookea/custom/bombon-cover.jpg", "#B9B5B0"],
-  ["/assets/bookea/custom/franco-cover.webp", "#0b0806"],
-  ["/assets/bookea/custom/marea-cover.jpg", "#CFE7E4"],
+  { bg: "#fbf4e8", fg: "#163f33", glow: "rgba(232,143,160,.32)", line: "rgba(22,63,51,.14)", shadow: ".22" },
 ];
 
 // Rebels Kite School stays hidden, as on /work.
@@ -53,11 +44,11 @@ const content = {
     view: "VIEW PROJECT",
     rail: "Go to project",
     projects: [
-      { number: "01", category: "WEBSITE", title: "Seaduced\nExperience", description: "A premium digital journey for private experiences on the water.", tags: ["WEB DESIGN", "DEVELOPMENT", "UX"], href: "/work/seaduced-experience", kind: "shot", image: "/assets/seaducedexperience/seaduced-experience-1-1280.webp", alt: "Seaduced Experience website" },
-      { number: "02", category: "CUSTOM SYSTEMS", title: "Bookea\nCustom Builds", description: "Three booking systems built around three businesses. The origin of Bookea SaaS.", tags: ["SYSTEM DESIGN", "DEVELOPMENT", "BOOKING"], href: "/work/bookea-a-medida", kind: "triptych" },
-      { number: "03", category: "SAAS PRODUCT", title: "Bookea", description: "A booking platform built to simplify how service businesses manage their appointments, clients and daily operations.", tags: ["PRODUCT DESIGN", "DEVELOPMENT", "SAAS"], href: "/work/bookea", kind: "poster" },
-      { number: "04", category: "ONLINE STORE", title: "Imagen\ncon Aura", description: "A store for printing photos in their original resolution, connected to an order system for the photographer.", tags: ["WEB DESIGN", "DEVELOPMENT", "ORDER SYSTEM"], href: "/work/imagen-con-aura", kind: "shot", image: "/assets/imagenconaura/home.webp", alt: "Imagen con Aura online store" },
-      { number: "05", category: "AUTOMATION SYSTEM", title: "Order\nFlow", description: "A web-based ordering system designed to turn conversations into structured orders and give businesses a clearer operational flow.", tags: ["SYSTEM DESIGN", "AUTOMATION", "DEVELOPMENT"], href: "/work/order-flow", kind: "shot", image: "/assets/orderflow/panelcontrol.png", alt: "Order Flow control panel" },
+      { number: "01", category: "WEBSITE", title: "Seaduced\nExperience", description: "A premium digital journey for private experiences on the water.", tags: ["WEB DESIGN", "DEVELOPMENT", "UX"], href: "/work/seaduced-experience", image: "/assets/seaducedexperience/seaduced-experience-1-1280.webp", alt: "Seaduced Experience website" },
+      { number: "02", category: "SAAS PRODUCT", title: "Vokea", description: "A booking platform built to simplify how service businesses manage their appointments, clients and daily operations.", tags: ["PRODUCT DESIGN", "DEVELOPMENT", "SAAS"], href: "/work/vokea", image: "/assets/vokea/vokea-panel-agenda.webp", alt: "Vokea" },
+      { number: "03", category: "ONLINE STORE", title: "Imagen\ncon Aura", description: "A store for printing photos in their original resolution, connected to an order system for the photographer.", tags: ["WEB DESIGN", "DEVELOPMENT", "ORDER SYSTEM"], href: "/work/imagen-con-aura", image: "/assets/imagenconaura/home.webp", alt: "Imagen con Aura online store" },
+      { number: "04", category: "AUTOMATION SYSTEM", title: "Order\nFlow", description: "A web-based ordering system designed to turn conversations into structured orders and give businesses a clearer operational flow.", tags: ["SYSTEM DESIGN", "AUTOMATION", "DEVELOPMENT"], href: "/work/order-flow", image: "/assets/orderflow/panelcontrol.png", alt: "Order Flow control panel" },
+      { number: "05", category: "WEBSITE", title: "La\nGruta", description: "A colorful, three-language website for a fashion and art boutique in Barcelona.", tags: ["WEB DESIGN", "DEVELOPMENT", "SEO"], href: "/work/la-gruta", image: "/assets/lagruta/inicio.webp", alt: "La Gruta website" },
     ] as Project[],
   },
   es: {
@@ -68,42 +59,22 @@ const content = {
     view: "VER PROYECTO",
     rail: "Ir al proyecto",
     projects: [
-      { number: "01", category: "SITIO WEB", title: "Seaduced\nExperience", description: "Una experiencia digital premium para experiencias privadas en el agua.", tags: ["DISEÑO WEB", "DESARROLLO", "UX"], href: "/work/seaduced-experience", kind: "shot", image: "/assets/seaducedexperience/seaduced-experience-1-1280.webp", alt: "Seaduced Experience website" },
-      { number: "02", category: "SISTEMAS A MEDIDA", title: "Bookea\nA medida", description: "Tres sistemas de reservas hechos a la medida de tres negocios. El origen de Bookea SaaS.", tags: ["DISEÑO DE SISTEMAS", "DESARROLLO", "RESERVAS"], href: "/work/bookea-a-medida", kind: "triptych" },
-      { number: "03", category: "PRODUCTO SAAS", title: "Bookea", description: "Una plataforma de reservas creada para simplificar la gestión diaria de negocios de servicios.", tags: ["DISEÑO DE PRODUCTO", "DESARROLLO", "SAAS"], href: "/work/bookea", kind: "poster" },
-      { number: "04", category: "TIENDA ONLINE", title: "Imagen\ncon Aura", description: "Una tienda para imprimir fotos en su resolución original, conectada a un sistema de pedidos para la fotógrafa.", tags: ["DISEÑO WEB", "DESARROLLO", "SISTEMA DE PEDIDOS"], href: "/work/imagen-con-aura", kind: "shot", image: "/assets/imagenconaura/home.webp", alt: "Imagen con Aura online store" },
-      { number: "05", category: "SISTEMA DE AUTOMATIZACIÓN", title: "Order\nFlow", description: "Un sistema web diseñado para convertir conversaciones en pedidos estructurados y dar a la operación un flujo más claro.", tags: ["DISEÑO DE SISTEMAS", "AUTOMATIZACIÓN", "DESARROLLO"], href: "/work/order-flow", kind: "shot", image: "/assets/orderflow/panelcontrol.png", alt: "Order Flow control panel" },
+      { number: "01", category: "SITIO WEB", title: "Seaduced\nExperience", description: "Una experiencia digital premium para experiencias privadas en el agua.", tags: ["DISEÑO WEB", "DESARROLLO", "UX"], href: "/work/seaduced-experience", image: "/assets/seaducedexperience/seaduced-experience-1-1280.webp", alt: "Seaduced Experience website" },
+      { number: "02", category: "PRODUCTO SAAS", title: "Vokea", description: "Una plataforma de reservas creada para simplificar la gestión diaria de negocios de servicios.", tags: ["DISEÑO DE PRODUCTO", "DESARROLLO", "SAAS"], href: "/work/vokea", image: "/assets/vokea/vokea-panel-agenda.webp", alt: "Vokea" },
+      { number: "03", category: "TIENDA ONLINE", title: "Imagen\ncon Aura", description: "Una tienda para imprimir fotos en su resolución original, conectada a un sistema de pedidos para la fotógrafa.", tags: ["DISEÑO WEB", "DESARROLLO", "SISTEMA DE PEDIDOS"], href: "/work/imagen-con-aura", image: "/assets/imagenconaura/home.webp", alt: "Imagen con Aura online store" },
+      { number: "04", category: "SISTEMA DE AUTOMATIZACIÓN", title: "Order\nFlow", description: "Un sistema web diseñado para convertir conversaciones en pedidos estructurados y dar a la operación un flujo más claro.", tags: ["DISEÑO DE SISTEMAS", "AUTOMATIZACIÓN", "DESARROLLO"], href: "/work/order-flow", image: "/assets/orderflow/panelcontrol.png", alt: "Order Flow control panel" },
+      { number: "05", category: "SITIO WEB", title: "La\nGruta", description: "Una web llena de color y en tres idiomas para una boutique de moda y arte en Barcelona.", tags: ["DISEÑO WEB", "DESARROLLO", "SEO"], href: "/work/la-gruta", image: "/assets/lagruta/inicio.webp", alt: "La Gruta website" },
     ] as Project[],
   },
 };
 
-function CardBody({ project, es }: { project: Project; es: boolean }) {
-  if (project.kind === "triptych") {
-    return (
-      <div className={styles.triptych}>
-        {covers.map(([src, bg]) => <div key={src} style={{ background: bg }}><img src={src} alt="" /></div>)}
-      </div>
-    );
-  }
-  if (project.kind === "poster") {
-    return (
-      <div className={styles.poster}>
-        <div className={styles.posterTop}><span>bookea</span><em>{es ? "LANZAMIENTO" : "LAUNCH"}</em></div>
-        <div className={styles.posterDate}><strong>{es ? "1 DIC" : "DEC 1"}</strong><small>{es ? "Lista de espera abierta" : "Waitlist open"}</small></div>
-        <div className={styles.posterBottom}>
-          <p>{es ? "Los 5 primeros en la lista, plan Pro gratis un mes." : "First 5 on the list get the Pro plan free for a month."}</p>
-          <span>{es ? "UNIRME →" : "JOIN →"}</span>
-        </div>
-      </div>
-    );
-  }
+function CardBody({ project }: { project: Project }) {
   return <img className={styles.shot} src={project.image} alt={project.alt} />;
 }
 
 export function WorkReel() {
   const { language } = useLanguage();
   const copy = content[language];
-  const es = language === "es";
   const total = copy.projects.length;
 
   const heroRef = useRef<HTMLElement>(null);
@@ -228,7 +199,7 @@ export function WorkReel() {
                 <a className={styles.cardWrap} href={project.href} aria-label={`${copy.view}: ${project.title.replace("\n", " ")}`} tabIndex={active === i ? 0 : -1}>
                   <div className={styles.card} data-card>
                     <div className={styles.bar} />
-                    <div className={styles.cardBody}><CardBody project={project} es={es} /></div>
+                    <div className={styles.cardBody}><CardBody project={project} /></div>
                   </div>
                 </a>
               </article>

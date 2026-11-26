@@ -32,6 +32,7 @@ export function SiteHeader({ tone = "light" }: SiteHeaderProps) {
           if (computed.backgroundColor !== "rgba(0, 0, 0, 0)" && computed.backgroundColor !== "transparent") { background = computed.backgroundColor; break; }
           current = current.parentElement;
         }
+        if (background === "transparent") background = window.getComputedStyle(document.body).backgroundColor;
         const match = background.match(/rgba?\(([^)]+)\)/);
         if (match) {
           const parts = match[1].split(",").map((part) => parseFloat(part.trim()));

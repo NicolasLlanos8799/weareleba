@@ -4,9 +4,9 @@ import { useRef, useState, type CSSProperties } from "react";
 import Image from "next/image";
 import { ArrowUpRight } from "@/components/system/ArrowUpRight";
 import { useLanguage } from "@/components/i18n/LanguageProvider";
-import styles from "./BookeaCaseStudy.module.css";
+import styles from "./VokeaCaseStudy.module.css";
 import { ShowcaseImage } from "@/components/system/ShowcaseImage";
-import { rv, useScrollEffects } from "./bookeaShared";
+import { rv, useScrollEffects } from "./vokeaShared";
 
 const base = "/assets/imagenconaura";
 

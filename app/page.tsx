@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { ScrollMotion } from "@/components/system/ScrollMotion";
 import { Hero } from "@/components/sections/Hero";
+import { HeroTransition } from "@/components/hero/HeroTransition";
 import { WhatWeDo } from "@/components/sections/WhatWeDo";
 import { WeAreLeba } from "@/components/sections/WeAreLeba";
 
@@ -12,7 +13,9 @@ export default function Home() {
       <ScrollMotion />
       <SiteHeader />
       <main>
-        <Hero />
+        <HeroTransition>
+          <Hero />
+        </HeroTransition>
         <WhatWeDo />
         <WeAreLeba />
       </main>

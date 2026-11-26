@@ -11,7 +11,7 @@ type Project = {
   tags: string[];
   href: string;
   hidden?: boolean; // kept in the data, not shown in the list
-  visual: "seaduced" | "bookea" | "custom" | "orders" | "aura" | "rebels";
+  visual: "seaduced" | "vokea" | "orders" | "aura" | "rebels";
 };
 
 const content = {
@@ -23,11 +23,10 @@ const content = {
     view: "VIEW PROJECT",
     projects: [
       { number: "01", category: "WEBSITE", title: "Seaduced\nExperience", description: "A premium digital journey for private experiences on the water.", tags: ["WEB DESIGN", "DEVELOPMENT", "UX"], href: "/work/seaduced-experience", visual: "seaduced" },
-      { number: "02", category: "CUSTOM SYSTEMS", title: "Bookea\nCustom Builds", description: "Three booking systems built around three businesses. The origin of Bookea SaaS.", tags: ["SYSTEM DESIGN", "DEVELOPMENT", "BOOKING"], href: "/work/bookea-a-medida", visual: "custom" },
-      { number: "03", category: "SAAS PRODUCT", title: "Bookea", description: "A booking platform built to simplify how service businesses manage their appointments, clients and daily operations.", tags: ["PRODUCT DESIGN", "DEVELOPMENT", "SAAS"], href: "/work/bookea", visual: "bookea" },
-      { number: "04", category: "ONLINE STORE", title: "Imagen\ncon Aura", description: "A store for printing photos in their original resolution, connected to an order system for the photographer.", tags: ["WEB DESIGN", "DEVELOPMENT", "ORDER SYSTEM"], href: "/work/imagen-con-aura", visual: "aura" },
-      { number: "05", category: "AUTOMATION SYSTEM", title: "Order\nFlow", description: "A web-based ordering system designed to turn conversations into structured orders and give businesses a clearer operational flow.", tags: ["SYSTEM DESIGN", "AUTOMATION", "DEVELOPMENT"], href: "/work/order-flow", visual: "orders" },
-      { number: "06", category: "MANAGEMENT SYSTEM", title: "Rebels Kite\nSchool", description: "A custom management system built to bring lessons, instructors, students and payments into one operational workspace.", tags: ["SYSTEM DESIGN", "DEVELOPMENT", "OPERATIONS"], href: "/work/rebels-kite-school", visual: "rebels", hidden: true },
+      { number: "02", category: "SAAS PRODUCT", title: "Vokea", description: "A booking platform built to simplify how service businesses manage their appointments, clients and daily operations.", tags: ["PRODUCT DESIGN", "DEVELOPMENT", "SAAS"], href: "/work/vokea", visual: "vokea" },
+      { number: "03", category: "ONLINE STORE", title: "Imagen\ncon Aura", description: "A store for printing photos in their original resolution, connected to an order system for the photographer.", tags: ["WEB DESIGN", "DEVELOPMENT", "ORDER SYSTEM"], href: "/work/imagen-con-aura", visual: "aura" },
+      { number: "04", category: "AUTOMATION SYSTEM", title: "Order\nFlow", description: "A web-based ordering system designed to turn conversations into structured orders and give businesses a clearer operational flow.", tags: ["SYSTEM DESIGN", "AUTOMATION", "DEVELOPMENT"], href: "/work/order-flow", visual: "orders" },
+      { number: "05", category: "MANAGEMENT SYSTEM", title: "Rebels Kite\nSchool", description: "A custom management system built to bring lessons, instructors, students and payments into one operational workspace.", tags: ["SYSTEM DESIGN", "DEVELOPMENT", "OPERATIONS"], href: "/work/rebels-kite-school", visual: "rebels", hidden: true },
     ] as Project[],
   },
   es: {
@@ -38,11 +37,10 @@ const content = {
     view: "VER PROYECTO",
     projects: [
       { number: "01", category: "SITIO WEB", title: "Seaduced\nExperience", description: "Una experiencia digital premium para experiencias privadas en el agua.", tags: ["DISEÑO WEB", "DESARROLLO", "UX"], href: "/work/seaduced-experience", visual: "seaduced" },
-      { number: "02", category: "SISTEMAS A MEDIDA", title: "Bookea\nA medida", description: "Tres sistemas de reservas hechos a la medida de tres negocios. El origen de Bookea SaaS.", tags: ["DISEÑO DE SISTEMAS", "DESARROLLO", "RESERVAS"], href: "/work/bookea-a-medida", visual: "custom" },
-      { number: "03", category: "PRODUCTO SAAS", title: "Bookea", description: "Una plataforma de reservas creada para simplificar la gestión diaria de negocios de servicios.", tags: ["DISEÑO DE PRODUCTO", "DESARROLLO", "SAAS"], href: "/work/bookea", visual: "bookea" },
-      { number: "04", category: "TIENDA ONLINE", title: "Imagen\ncon Aura", description: "Una tienda para imprimir fotos en su resolución original, conectada a un sistema de pedidos para la fotógrafa.", tags: ["DISEÑO WEB", "DESARROLLO", "SISTEMA DE PEDIDOS"], href: "/work/imagen-con-aura", visual: "aura" },
-      { number: "05", category: "SISTEMA DE AUTOMATIZACIÓN", title: "Order\nFlow", description: "Un sistema web diseñado para convertir conversaciones en pedidos estructurados y dar a la operación un flujo más claro.", tags: ["DISEÑO DE SISTEMAS", "AUTOMATIZACIÓN", "DESARROLLO"], href: "/work/order-flow", visual: "orders" },
-      { number: "06", category: "SISTEMA DE GESTIÓN", title: "Rebels Kite\nSchool", description: "Un sistema de gestión a medida creado para centralizar clases, profesores, alumnos y pagos en un único espacio operativo.", tags: ["DISEÑO DE SISTEMAS", "DESARROLLO", "OPERACIONES"], href: "/work/rebels-kite-school", visual: "rebels", hidden: true },
+      { number: "02", category: "PRODUCTO SAAS", title: "Vokea", description: "Una plataforma de reservas creada para simplificar la gestión diaria de negocios de servicios.", tags: ["DISEÑO DE PRODUCTO", "DESARROLLO", "SAAS"], href: "/work/vokea", visual: "vokea" },
+      { number: "03", category: "TIENDA ONLINE", title: "Imagen\ncon Aura", description: "Una tienda para imprimir fotos en su resolución original, conectada a un sistema de pedidos para la fotógrafa.", tags: ["DISEÑO WEB", "DESARROLLO", "SISTEMA DE PEDIDOS"], href: "/work/imagen-con-aura", visual: "aura" },
+      { number: "04", category: "SISTEMA DE AUTOMATIZACIÓN", title: "Order\nFlow", description: "Un sistema web diseñado para convertir conversaciones en pedidos estructurados y dar a la operación un flujo más claro.", tags: ["DISEÑO DE SISTEMAS", "AUTOMATIZACIÓN", "DESARROLLO"], href: "/work/order-flow", visual: "orders" },
+      { number: "05", category: "SISTEMA DE GESTIÓN", title: "Rebels Kite\nSchool", description: "Un sistema de gestión a medida creado para centralizar clases, profesores, alumnos y pagos en un único espacio operativo.", tags: ["DISEÑO DE SISTEMAS", "DESARROLLO", "OPERACIONES"], href: "/work/rebels-kite-school", visual: "rebels", hidden: true },
     ] as Project[],
   },
 };
@@ -66,44 +64,20 @@ function AuraVisual({ href }: { href: string }) {
       <a href={href} className={styles.visualLink} aria-label="View Imagen con Aura project">
         <div className={styles.auraFrame}>
           <img src="/assets/imagenconaura/home.webp" alt="Imagen con Aura online store" />
-          <span className={styles.visualMark}>04</span>
-        </div>
-      </a>
-    </div>
-  );
-}
-
-function CustomVisual({ href }: { href: string }) {
-  const tiles = [["/assets/bookea/custom/bombon-cover.jpg", "#B9B5B0"], ["/assets/bookea/custom/franco-cover.webp", "#0b0806"], ["/assets/bookea/custom/marea-cover.jpg", "#CFE7E4"]];
-  return (
-    <div className={`${styles.visual} ${styles.custom}`}>
-      <a href={href} className={styles.visualLink} aria-label="View Bookea custom builds">
-        <div className={styles.customFrame}>
-          {tiles.map(([src, bg], i) => <div key={src} style={{ background: bg }}><img src={src} alt="" style={{ objectFit: "cover" }} /></div>)}
-          <span className={styles.visualMark}>02</span>
-        </div>
-      </a>
-    </div>
-  );
-}
-
-function BookeaVisual({ href }: { href: string }) {
-  const { language } = useLanguage();
-  const es = language === "es";
-  return (
-    <div className={`${styles.visual} ${styles.bookea}`}>
-      <a href={`${href}#waitlist`} className={styles.visualLink} aria-label={es ? "Unirme a la lista de espera de Bookea" : "Join the Bookea waitlist"}>
-        <div className={styles.posterFrame}>
-          <div className={styles.posterTop}><span>bookea</span><em>{es ? "LANZAMIENTO" : "LAUNCH"}</em></div>
-          <div className={styles.posterDate}>
-            <strong>{es ? "1 DIC" : "DEC 1"}</strong>
-            <small>{es ? "Lista de espera abierta" : "Waitlist open"}</small>
-          </div>
-          <div className={styles.posterBottom}>
-            <p>{es ? "Los 5 primeros en la lista, plan Pro gratis un mes." : "First 5 on the list get the Pro plan free for a month."}</p>
-            <span>{es ? "UNIRME →" : "JOIN →"}</span>
-          </div>
           <span className={styles.visualMark}>03</span>
+        </div>
+      </a>
+    </div>
+  );
+}
+
+function VokeaVisual({ href }: { href: string }) {
+  return (
+    <div className={`${styles.visual} ${styles.vokea}`}>
+      <a href={href} className={styles.visualLink} aria-label="View Vokea project">
+        <div className={styles.auraFrame}>
+          <img src="/assets/vokea/vokea-panel-agenda.webp" alt="Vokea admin panel" />
+          <span className={styles.visualMark}>02</span>
         </div>
       </a>
     </div>
@@ -116,7 +90,7 @@ function OrdersVisual({ href }: { href: string }) {
       <a href={href} className={styles.visualLink} aria-label="View automated ordering system project">
         <div className={styles.ordersFrame}>
           <img src="/assets/orderflow/panelcontrol.png" alt="Order Flow control panel" />
-          <span className={styles.visualMark}>05</span>
+          <span className={styles.visualMark}>04</span>
         </div>
       </a>
     </div>
@@ -139,7 +113,7 @@ function RebelsVisual({ href }: { href: string }) {
               </div>
             </div>
           </div>
-          <span className={styles.visualMark}>06</span>
+          <span className={styles.visualMark}>05</span>
         </div>
       </a>
     </div>
@@ -151,7 +125,7 @@ function HeroCollage() {
     <div className={styles.collage} aria-hidden="true">
       <div className={`${styles.card} ${styles.cardA}`}><i /><img src="/assets/seaducedexperience/seaduced-experience-1-800.webp" alt="" /></div>
       <div className={`${styles.card} ${styles.cardB}`}><i /><img src="/assets/orderflow/panelcontrol.png" alt="" /></div>
-      <div className={`${styles.card} ${styles.cardC}`}><i /><img src="/assets/bookea/custom/franco-cover.webp" alt="" /></div>
+      <div className={`${styles.card} ${styles.cardC}`}><i /><img src="/assets/imagenconaura/home.webp" alt="" /></div>
     </div>
   );
 }
@@ -192,8 +166,7 @@ export function WorkPortfolio() {
               <a href={project.href}>{copy.view} <b>⟶</b></a>
             </div>
             {project.visual === "seaduced" && <SeaducedVisual href={project.href} />}
-            {project.visual === "bookea" && <BookeaVisual href={project.href} />}
-            {project.visual === "custom" && <CustomVisual href={project.href} />}
+            {project.visual === "vokea" && <VokeaVisual href={project.href} />}
             {project.visual === "aura" && <AuraVisual href={project.href} />}
             {project.visual === "orders" && <OrdersVisual href={project.href} />}
             {project.visual === "rebels" && <RebelsVisual href={project.href} />}
