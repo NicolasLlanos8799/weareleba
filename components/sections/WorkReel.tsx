@@ -32,6 +32,7 @@ const themes: Theme[] = [
   { bg: "#e8e6df", fg: "#202628", glow: "rgba(200,183,157,.38)", line: "rgba(32,38,40,.12)", shadow: ".22" },
   { bg: "#080b0d", fg: "#f3f1ec", glow: "rgba(120,90,220,.16)", line: "rgba(255,255,255,.12)", shadow: ".6" },
   { bg: "#fbf4e8", fg: "#163f33", glow: "rgba(232,143,160,.32)", line: "rgba(22,63,51,.14)", shadow: ".22" },
+  { bg: "#0f1017", fg: "#f3f1fb", glow: "rgba(120,104,240,.24)", line: "rgba(190,180,255,.18)", shadow: ".6" },
 ];
 
 // Rebels Kite School stays hidden, as on /work.
@@ -49,6 +50,7 @@ const content = {
       { number: "03", category: "ONLINE STORE", title: "Imagen\ncon Aura", description: "A store for printing photos in their original resolution, connected to an order system for the photographer.", tags: ["WEB DESIGN", "DEVELOPMENT", "ORDER SYSTEM"], href: "/work/imagen-con-aura", image: "/assets/imagenconaura/home.webp", alt: "Imagen con Aura online store" },
       { number: "04", category: "AUTOMATION SYSTEM", title: "Order\nFlow", description: "A web-based ordering system designed to turn conversations into structured orders and give businesses a clearer operational flow.", tags: ["SYSTEM DESIGN", "AUTOMATION", "DEVELOPMENT"], href: "/work/order-flow", image: "/assets/orderflow/panelcontrol.png", alt: "Order Flow control panel" },
       { number: "05", category: "WEBSITE", title: "La\nGruta", description: "A colorful, three-language website for a fashion and art boutique in Barcelona.", tags: ["WEB DESIGN", "DEVELOPMENT", "SEO"], href: "/work/la-gruta", image: "/assets/lagruta/inicio.webp", alt: "La Gruta website" },
+      { number: "06", category: "IN-HOUSE PRODUCT · AI", title: "Agente\nLeba", description: "A sales assistant that replies on WhatsApp, Instagram and Messenger using each business's information.", tags: ["PRODUCT DESIGN", "DEVELOPMENT", "AI"], href: "/work/agente-leba", image: "/assets/agenteleba/panel-bandeja.webp", alt: "Agente Leba inbox" },
     ] as Project[],
   },
   es: {
@@ -64,6 +66,7 @@ const content = {
       { number: "03", category: "TIENDA ONLINE", title: "Imagen\ncon Aura", description: "Una tienda para imprimir fotos en su resolución original, conectada a un sistema de pedidos para la fotógrafa.", tags: ["DISEÑO WEB", "DESARROLLO", "SISTEMA DE PEDIDOS"], href: "/work/imagen-con-aura", image: "/assets/imagenconaura/home.webp", alt: "Imagen con Aura online store" },
       { number: "04", category: "SISTEMA DE AUTOMATIZACIÓN", title: "Order\nFlow", description: "Un sistema web diseñado para convertir conversaciones en pedidos estructurados y dar a la operación un flujo más claro.", tags: ["DISEÑO DE SISTEMAS", "AUTOMATIZACIÓN", "DESARROLLO"], href: "/work/order-flow", image: "/assets/orderflow/panelcontrol.png", alt: "Order Flow control panel" },
       { number: "05", category: "SITIO WEB", title: "La\nGruta", description: "Una web llena de color y en tres idiomas para una boutique de moda y arte en Barcelona.", tags: ["DISEÑO WEB", "DESARROLLO", "SEO"], href: "/work/la-gruta", image: "/assets/lagruta/inicio.webp", alt: "La Gruta website" },
+      { number: "06", category: "PRODUCTO PROPIO · IA", title: "Agente\nLeba", description: "Un asistente de ventas que responde en WhatsApp, Instagram y Messenger con la información de cada negocio.", tags: ["DISEÑO DE PRODUCTO", "DESARROLLO", "IA"], href: "/work/agente-leba", image: "/assets/agenteleba/panel-bandeja.webp", alt: "Agente Leba inbox" },
     ] as Project[],
   },
 };

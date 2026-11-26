@@ -268,7 +268,8 @@
 }
 
 /* The Vokea panel has its logo against the left edge: crop from the right instead. */
-.shot[src^="/assets/vokea/"] {
+.shot[src^="/assets/vokea/"],
+.shot[src^="/assets/agenteleba/"] {
   object-position: top left;
 }
 
