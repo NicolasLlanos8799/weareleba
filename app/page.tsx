@@ -4,6 +4,7 @@ import { SiteFooter } from "@/components/layout/SiteFooter";
 import { ScrollMotion } from "@/components/system/ScrollMotion";
 import { Hero } from "@/components/sections/Hero";
 import { WhatWeDo } from "@/components/sections/WhatWeDo";
+import { Pricing } from "@/components/sections/Pricing";
 import { WeAreLeba } from "@/components/sections/WeAreLeba";
 
 export default function Home() {
@@ -14,6 +15,7 @@ export default function Home() {
       <main>
         <Hero />
         <WhatWeDo />
+        <Pricing />
         <WeAreLeba />
       </main>
       <SiteFooter />
