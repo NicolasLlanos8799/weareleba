@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     title,
     description,
     locale: "en_US",
-    images: [{ url: "/portada.png", alt: "WE ARE LEBA — Digital Systems Studio" }],
+    images: [{ url: "/assets/generated/og-leba.jpg", alt: "WE ARE LEBA — Digital Systems Studio" }],
   },
   twitter: {
     card: "summary_large_image",
     title,
     description,
-    images: ["/portada.png"],
+    images: ["/assets/generated/og-leba.jpg"],
   },
 };
 
