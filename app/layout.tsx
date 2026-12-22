@@ -86,9 +86,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/assets/generated/portada.png",
-        width: 1600,
-        height: 900,
+        url: "/assets/generated/og-leba.jpg",
+        width: 1200,
+        height: 630,
         alt: "WE ARE LEBA — Digital Systems Studio",
       },
     ],
@@ -97,7 +97,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "WE ARE LEBA — Digital Systems Studio",
     description: "We design digital systems that organize, automate and help modern businesses grow.",
-    images: ["/assets/generated/portada.png"],
+    images: ["/assets/generated/og-leba.jpg"],
   },
   icons: {
     icon: [
