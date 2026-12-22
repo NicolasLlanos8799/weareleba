@@ -1,0 +1,9 @@
+.silk {
+  background: #0e0f13 url("/assets/generated/hero-silk.webp") center / cover no-repeat;
+}
+
+@media (max-width: 900px) and (orientation: portrait) {
+  .silk {
+    background-image: url("/assets/generated/hero-silk-mobile.webp");
+  }
+}

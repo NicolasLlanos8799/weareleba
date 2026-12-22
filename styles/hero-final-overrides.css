@@ -85,3 +85,6 @@
 @media (max-width: 700px) {
   .hero-cinematic .hero-content { padding-bottom: 140px !important; }
 }
+
+/* Gradient hero: full-strength copy for contrast */
+.hero-cinematic .hero-body { color: #fff !important; }
