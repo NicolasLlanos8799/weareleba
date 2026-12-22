@@ -1,5 +1,5 @@
 .silk {
-  background: #232a86 url("/assets/generated/hero-silk.webp") center / cover no-repeat;
+  background: #4f8c9c url("/assets/generated/hero-silk.webp") center / cover no-repeat;
 }
 
 @media (max-width: 900px) and (orientation: portrait) {
